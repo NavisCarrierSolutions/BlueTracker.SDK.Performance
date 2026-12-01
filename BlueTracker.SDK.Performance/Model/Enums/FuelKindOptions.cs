@@ -144,6 +144,81 @@ namespace BlueTracker.SDK.Performance.Model.Enums
         /// <summary>
         /// LNG (produced by electricity from renewable sources).
         /// </summary>
-        ELNG
+        ELNG,
+
+        /// <summary>
+        /// LPG (Liquid petroleum gas)
+        /// </summary>
+        LPG,
+
+        /// <summary>
+        /// Blue LNG (low carbon Liquefied Natural Gas)
+        /// </summary>
+        BlueLNG,
+
+        /// <summary>
+        /// Bio LPG
+        /// </summary>
+        BioLPG,
+
+        /// <summary>
+        /// RDME (Renewable DiMethyl Ether)
+        /// </summary>
+        RDME,
+
+        /// <summary>
+        /// RDME Blend (Renewable DiMethyl Ether Blend)
+        /// </summary>
+        RDMEBlend,
+
+        /// <summary>
+        /// Blue Methanol (low carbon Methanol)
+        /// </summary>
+        BlueMethanol,
+
+        /// <summary>
+        /// Bio Ethanol
+        /// </summary>
+        BioEthanol,
+
+        /// <summary>
+        /// NH3 (Ammonia)
+        /// </summary>
+        NH3,
+
+        /// <summary>
+        /// Blue NH3 (low carbon Ammonia)
+        /// </summary>
+        BlueNH3,
+
+        /// <summary>
+        /// Bio NH3 (Bio Ammonia)
+        /// </summary>
+        BioNH3,
+
+        /// <summary>
+        /// NH3 (synthetic Ammonia)
+        /// </summary>
+        ENH3,
+
+        /// <summary>
+        /// H2 (Hydrogen)
+        /// </summary>
+        H2,
+
+        /// <summary>
+        /// Blue H2 (low carbon Hydrogen)
+        /// </summary>
+        BlueH2,
+
+        /// <summary>
+        /// H2 (synthetic Hydrogen)
+        /// </summary>
+        EH2,
+
+        /// <summary>
+        /// Bio H2 (bio Hydrogen)
+        /// </summary>
+        BioH2
     }
 }
