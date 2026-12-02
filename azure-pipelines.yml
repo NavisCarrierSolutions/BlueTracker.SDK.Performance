@@ -144,9 +144,9 @@ stages:
             deploy:
               steps:
                 - task: NuGetToolInstaller@1
-                  displayName: 'Use NuGet 5.6.0'
+                  displayName: 'Install NuGet 7.6.0'
                   inputs:
-                    versionSpec: 5.6.0
+                    versionSpec: 7.6.0
                     checkLatest: true
 
                 - task: NuGetCommand@2
