@@ -38,5 +38,17 @@ namespace BlueTracker.SDK.Performance.Model.Basic.Report
         /// </summary>
         [JsonProperty("bdnNumber")]
         public string BdnNumber { get; set; }
+
+        /// <summary>
+        /// Supplier of the lube oil.
+        /// </summary>
+        [JsonProperty("supplier")]
+        public string Supplier { get; set; }
+
+        /// <summary>
+        /// Grade of the lube oil.
+        /// </summary>
+        [JsonProperty("grade")]
+        public string Grade { get; set; }
     }
 }
