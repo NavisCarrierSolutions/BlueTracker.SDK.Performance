@@ -106,5 +106,11 @@ namespace BlueTracker.SDK.Performance.DTO.Query
         /// </summary>
         [JsonProperty("portOfRegistry")]
         public OwnerShort PortOfRegistry { get; set; }
+
+        /// <summary>
+        /// Year in which the ship was built.
+        /// </summary>
+        [JsonProperty("yearOfBuild")]
+        public int? YearOfBuild { get; set; }
     }
 }

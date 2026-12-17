@@ -396,5 +396,10 @@ namespace BlueTracker.SDK.Performance.DTO.Query
         /// Average plausibility score. (%)
         /// </summary>
         public double? PlausibilityScore { get; set; }
+
+        /// <summary>
+        /// Voluntary emissions per aggregate and fuel kind.
+        /// </summary>
+        public System.Collections.Generic.IReadOnlyList<VoluntaryEmission> VoluntaryEmissions { get; set; }
     }
 }
