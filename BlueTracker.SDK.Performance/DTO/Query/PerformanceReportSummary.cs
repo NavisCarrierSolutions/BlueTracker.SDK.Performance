@@ -3338,5 +3338,10 @@ namespace BlueTracker.SDK.Performance.DTO.Query
         /// E-Methanol average GHG intensity value 'E' (gCO2eq/MJ) represents greenhouse gas emissions per unit of energy for biofuels and e-fuels.
         /// </summary>
         public double? BunkerGhgIntensityEMethanol { get; set; }
+
+        /// <summary>
+        /// Voluntary emissions per aggregate and fuel kind for the current report.
+        /// </summary>
+        public System.Collections.Generic.IReadOnlyList<VoluntaryEmission> VoluntaryEmissions { get; set; }
     }
 }
